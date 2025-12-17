@@ -1,0 +1,54 @@
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor/IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*.orig
+
+# Brewfile (optional - uncomment if you don't want to track generated Brewfiles)
+# Brewfile
+# *.brewfile
+
+# Personal configuration files
+.env
+.env.local
+*.local
+
+# Test/development files
+test/
+tests/
+*.test.sh
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Shell history (if accidentally created)
+.bash_history
+.zsh_history
+
